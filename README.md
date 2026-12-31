@@ -38,7 +38,4 @@ tar -cJpf /root/linux-full-backup.tar.xz \
     --exclude=/mnt \
     --one-file-system \  /mnt/(linux) name with which its mounted on 
 
-==== VS CODE ===== 
 
-put folder vscode and vscode-shared in ~/(with . to keep hidden) 
-and the other in ~/.config/Code
