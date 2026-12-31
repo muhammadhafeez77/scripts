@@ -17,7 +17,7 @@ sha256sum -c archive.tar.xz.sha256
 
 # === making a system archive ======
 
-(use gentoo gui iso )
+(use gentoo gui iso )[https://www.gentoo.org/downloads/]
 
 # **************** LFS ONLY   ****************** 
 
