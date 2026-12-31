@@ -26,7 +26,7 @@ tar -cpJf /path/to/backup-$(date +%F).tar.xz \
     --exclude=/tmp --exclude=/mnt --exclude=/sources \
     --one-file-system --numeric-owner --xattrs /
 
-# *********  GENERAL LINUX SYSTEMS (FHS COMPLIANT) *****
+# *** GENERAL LINUX SYSTEMS (FHS COMPLIANT) ***
 
 tar -cJpf /root/linux-full-backup.tar.xz \
     --exclude=/proc \
